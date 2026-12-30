@@ -55,7 +55,7 @@ def is_ok(text):
 
 
 # Faqat shu matnlar vazifani "bajarildi" qiladi
-DONE_WORD = re.compile(r"^\W*(done|fixed|tayyor)\b", re.IGNORECASE)
+DONE_WORD = re.compile(r"^\W*(done|fixed|tayyor|called)\b", re.IGNORECASE)
 DONE_LABEL = re.compile(
     r"\b(cycle reset|cycle location|shift reset|last delivery|delivery location|last pick ?up|pick ?up location)\s*:",
     re.IGNORECASE)
